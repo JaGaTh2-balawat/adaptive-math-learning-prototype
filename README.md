@@ -2,26 +2,20 @@ An AI-powered adaptive math learning tool designed for children aged 5–10.
 It helps kids learn basic arithmetic — addition, subtraction, multiplication, and division — in a fun and personalized way.
 The app automatically adjusts question difficulty based on how the child performs.
 
-🚀 Features
-
-✅ Adaptive Difficulty – The system tracks answers and adjusts question complexity.
-✅ Interactive & Child-Friendly UI – Bright, simple, and easy to use for young learners.
-✅ Instant Feedback – Encourages the child with positive reinforcement or helpful hints.
-✅ Dynamic Question Generator – Randomly generates math problems for each session.
-✅ Progress Awareness – Makes the experience more like a game than a test.
+🚀 Features:
+>Adaptive Difficulty – The system tracks answers and adjusts question complexity.
+>Interactive & Child-Friendly UI – Bright, simple, and easy to use for young learners.
+>Instant Feedback – Encourages the child with positive reinforcement or helpful hints.
+>Dynamic Question Generator – Randomly generates math problems for each session.
+>Progress Awareness – Makes the experience more like a game than a test.
 
 🧠 How It Works
-
-The child starts with easy-level questions.
-
-If the answer is correct, difficulty level increases.
-
-If the answer is wrong, the same level continues with hints.
-
-The app automatically adapts to the child’s pace and skill.
+->The child starts with easy-level questions.
+->If the answer is correct, difficulty level increases.
+->If the answer is wrong, the same level continues with hints.
+->The app automatically adapts to the child’s pace and skill.
 
 🧰 Technologies Used
-
 🖥️ Frontend:
 Built using Streamlit to create an interactive, child-friendly and visually appealing web interface.
 
